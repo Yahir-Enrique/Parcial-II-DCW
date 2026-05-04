@@ -1,4 +1,5 @@
-# PokéCards Market - PockéStock <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/6f102414-9703-4c42-980d-6e0bb354011e" />
+# PokéCards Market - PockéStock <img width="24" height="24" alt="image" src="https://github.com/user-attachments/assets/3daa0a65-a7e6-4fdc-8195-74b6177102c6" />
+
 
 
 > Sistema de e-commerce de cartas coleccionables Pokémon con pagos via PayPal Sandbox.  
